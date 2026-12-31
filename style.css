@@ -22,3 +22,15 @@ section {
 }
 h1, h2 { margin-top: 0; }
 li { margin: 8px 0; }
+
+.weekly-plan {
+  margin-bottom: 20px;
+  padding: 22px;
+  background: #fffaf4;
+  border: 1px solid #f0dfc8;
+}
+.weekly-plan h2 { margin: 0 0 14px; color: #9b5d2a; }
+.plan-list { display: grid; gap: 12px; }
+.plan-list article { padding: 14px 16px; background: #fff; border-left: 4px solid #d99a63; }
+.plan-list strong { color: #34495e; }
+.plan-list p { margin: 4px 0 0; color: #687887; }
