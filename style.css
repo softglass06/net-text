@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", sans-serif;
+  color: #243447;
+  background: #f2f4f6;
+}
+header {
+  padding: 48px 20px;
+  text-align: center;
+  background: #dce7f0;
+}
+main {
+  width: min(900px, 92%);
+  margin: 28px auto;
+}
+section {
+  margin-bottom: 20px;
+  padding: 22px;
+  background: white;
+  border: 1px solid #d8e0e7;
+}
+h1, h2 { margin-top: 0; }
+li { margin: 8px 0; }
